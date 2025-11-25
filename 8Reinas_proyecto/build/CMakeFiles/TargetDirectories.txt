@@ -1,0 +1,3 @@
+C:/Users/Bangho/Desktop/Trabajos_material/Especialidad_SEMB/Patrones y algoritmos de software/algorithms-and-patterns/Practicas_mias/8Reinas_proyecto/build/CMakeFiles/Reinas8.dir
+C:/Users/Bangho/Desktop/Trabajos_material/Especialidad_SEMB/Patrones y algoritmos de software/algorithms-and-patterns/Practicas_mias/8Reinas_proyecto/build/CMakeFiles/edit_cache.dir
+C:/Users/Bangho/Desktop/Trabajos_material/Especialidad_SEMB/Patrones y algoritmos de software/algorithms-and-patterns/Practicas_mias/8Reinas_proyecto/build/CMakeFiles/rebuild_cache.dir
